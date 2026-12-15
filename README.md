@@ -38,7 +38,7 @@ This repository accompanies the final report presenting a **Physics-Informed Gau
 
 ## 3. Key Experimental Specifications
 
-* **Static Base Memory:** $M_{\text{base}} = 2651.07\text{ MB}$ (4-bit NF4 `Phi-3-mini-4k-instruct` at $B=8$).
+* **Static Base Memory:** $M_{\text{base}} = 2651.07\text{MB}$ (4-bit NF4 `Phi-3-mini-4k-instruct` at $B=8$).
 * **30-Step Isolated Profiling:** 36 runs spanning LoRA rank $r \in \{4, 8, 16, 32\}$, target modules $\{\text{Attn-Only}, \text{MLP-Only}, \text{All-Linear}\}$, and sequence length $L \in \{128, 256, 512\}$.
 * **GSM8k Anchor Training:** 6 factorial anchors (IDs 5, 8, 17, 20, 29, 32) trained at $B=8, L=256$ for **1 epoch / 250 steps** on `train[:2000]`.
 * **Downstream Evaluation:** GSM8k Exact Match accuracy and format compliance evaluated on $N=200$ test samples.
