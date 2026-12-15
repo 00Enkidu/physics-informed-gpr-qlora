@@ -33,7 +33,6 @@ This repository accompanies the final report presenting a **Physics-Informed Gau
     ├── Partial_(30_steps)_Fine_Tuning_(ID_1_12).ipynb   # 30-step profiling: Attn-Only (IDs 1–12)
     ├── Partial_(30_steps)_Fine_Tuning_(ID_13_24).ipynb  # 30-step profiling: MLP-Only (IDs 13–24)
     ├── Partial_(30_steps)_Fine_Tuning_(ID_25_36).ipynb  # 30-step profiling: All-Linear (IDs 25–36)
-    ├── partial_(30_steps)_fine_tuning_*.py      # Profiling helper script
     └── Fine_Tune_Phi_3_Test.ipynb               # Initial exploratory testing notebook
 ```
 
