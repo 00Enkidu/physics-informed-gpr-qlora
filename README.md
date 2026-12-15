@@ -48,7 +48,7 @@ This repository accompanies the final report presenting a **Physics-Informed Gau
 
 1. **Profile the 36-Configuration Grid:** Run the three 30-step profiling notebooks under `code/` (`Partial_(30_steps)_Fine_Tuning_(ID_1_12).ipynb`, `Partial_(30_steps)_Fine_Tuning_(ID_13_24).ipynb`, and `Partial_(30_steps)_Fine_Tuning_(ID_25_36).ipynb`) to collect peak allocated/reserved VRAM and timing telemetry for IDs 1–36.
 2. **Run Full-Trajectory Anchors & GSM8k Evaluation:** Execute the 6 anchor notebooks (`code/Full_Fine_Tuning_(ID_5/8/17/20/29/32).ipynb`) to fine-tune for 1 epoch (250 steps) on `train[:2000]` and evaluate Exact Match accuracy on GSM8k ($N=200$).
-3. **Fit GPR & Generate Figures:** Run `code/Gaussian_Process.ipynb` to perform 36-fold LOOCV across candidate ARD kernels, compute multi-threshold OOM probabilities ($4\text{GB}$–$8\text{GB}$), and export the 5 figures into `figures/`.
+3. **Fit GPR & Generate Figures:** Run `code/Gaussian_Process.ipynb` to perform 36-fold LOOCV across candidate ARD kernels, compute multi-threshold OOM probabilities ($4\text{GB}$– $8\text{GB}$), and export the 5 figures into `figures/`.
 
 ## 5. Environment & Hardware Notes
 
