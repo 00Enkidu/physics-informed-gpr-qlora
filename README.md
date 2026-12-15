@@ -15,7 +15,7 @@ This repository accompanies the final report presenting a **Physics-Informed Gau
 ├── Project Report.pdf                           # Compiled final project report (with 36-run Appendix)
 ├── README.md                                    # Project documentation and reproduction guide
 ├── Proposal/
-│   └── CS_680_Proposal_Chongyi_Wang.pdf         # Initial project proposal
+│   └── Proposal.pdf         # Initial project proposal
 ├── figures/                                     # Generated figures included in the report
 │   ├── fig1_loocv_parity_and_residuals.png
 │   ├── fig2_kernel_benchmark_and_ard.png
